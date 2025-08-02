@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+body{
+    background-image: url(./image/heartBg.avif); /* Replace with your image URL */
+    background-size: cover; /* Cover the entire area of the element */
+    background-position: center; /* Center the image */
+}
+
+
